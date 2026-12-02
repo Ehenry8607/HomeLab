@@ -147,6 +147,8 @@ Captured 2026-10-28 with `lsblk -d -o NAME,SIZE,MODEL`.
 |---|---|---|---|
 | `nvme0n1` | 238.5G | WD `PC SN520 SDAPNUW-256G-1006` | Proxmox OS: 1G EFI, LVM `pve-root` 229.5G (`/`) and `pve-swap` 8G |
 
+**Backups:** `local` can't take snapshots, so nightly backups of its guests run in suspend mode. vzdump stages them in local `/var/tmp` (`tmpdir` in `/etc/vzdump.conf`) before writing to `Backup-Share`, which keeps the pause short.
+
 ## History: Unraid → Proxmox migration
 
 HydraServer originally ran bare-metal Unraid. It was rebuilt as a Proxmox host with ZFS storage, Unraid demoted to a VM for the media array, and every service moved into its own LXC.

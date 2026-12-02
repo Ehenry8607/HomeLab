@@ -4,6 +4,7 @@ Newest first. Format: `YYYY-MM-DD: change (link to doc)`.
 
 ## 2026
 
+- **2026-12-01:** prodesk-worker stages nightly backups on local disk before writing them to `Backup-Share`. ([Proxmox](docs/proxmox/README.md))
 - **2026-11-27:** Pre-publication review: README describes the repo as public documentation; removed an admin login method, an open recovery TODO, and alert-email details. ([README](README.md))
 - **2026-11-27:** InfluxDB and Grafana have static mappings in Dnsmasq. ([Networking](docs/networking/README.md))
 - **2026-11-27:** Splunk is reachable at `https://splunk.hydralab.lan` through Caddy and listed under Monitoring on Homepage. ([Reverse proxy](docs/networking/reverse-proxy.md), [Homepage](docs/dashboard/homepage.md))
